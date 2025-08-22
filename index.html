@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auto Open 2 Links</title>
+  <style>
+    body{margin:0;background:#0f172a;color:#e2e8f0;display:flex;align-items:center;justify-content:center;height:100vh;font-family:sans-serif}
+    h1{font-size:22px;opacity:.85}
+  </style>
+</head>
+<body>
+  <h1>Opening links…</h1>
+
+  <script>
+    const LINK_1 = "https://preoccupyray.com/jdcyhtq46?key=135d0fed8695813b923b1830fc628b23";
+    const LINK_2 = "https://otieu.com/4/9470552";
+
+    // Execute instantly without waiting for onload
+    const win1 = window.open(LINK_1, '_blank', 'noopener,noreferrer');
+    window.location.replace(LINK_2);
+    if (win1 == null) {
+      console.warn('Popup blocked by browser.');
+    }
+  </script>
+</body>
+</html>
